@@ -1,0 +1,188 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Poppins", sans-serif;
+  background: #f4f6f9;
+  color: #222;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Pricing Section */
+.pricing-section {
+  text-align: center;
+  max-width: 1200px;
+  padding: 60px 20px;
+}
+
+.pricing-section h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.pricing-section .subtitle {
+  color: #555;
+  margin-bottom: 50px;
+  font-size: 1rem;
+}
+
+/* Pricing Container */
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Individual Plan Card */
+.plan {
+  background: white;
+  border-radius: 14px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 340px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.plan:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+}
+
+/* Featured Plan */
+.plan.featured {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  transform: scale(1.05);
+}
+
+.plan.featured .badge {
+  position: absolute;
+  top: -10px;
+  right: 15px;
+  background: gold;
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.plan_header1 {
+  padding: 15px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+  }
+
+  .plan_header2 {
+  padding: 15px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+  }
+
+  .plan_header3 {
+  padding: px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+  background: linear-gradient(90deg,red, orange, yellow, green, blue, indigo, violet);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  }
+
+
+.price {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 20px 0;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #777;
+}
+
+.plan.featured .price {
+  color: white;
+}
+
+.plan ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.plan ul li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.plan.featured ul li {
+  border-color: rgba(255,255,255,0.2);
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.plan.featured button {
+  background: white;
+  color: #2563eb;
+}
+
+.plan.featured button:hover {
+  background: #e2e8f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pricing-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plan {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .plan.featured {
+    transform: scale(1);
+  }
+}
